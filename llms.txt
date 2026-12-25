@@ -1,0 +1,9 @@
+# Odd jobs
+
+What will my odd jobs bring in this year?
+
+A bit of everything, for whoever calls. Regular clients and one-off jobs, with the season, drive time and unpaid invoices.
+
+- Not open yet. A person can ask for it at https://oddjobs.yearyield.dev/ and get an email when it opens.
+- Every industry: https://yearyield.dev/llms.txt
+- Made by Magnitude Inc., as part of OpenOrigin (https://openorigin.sh).
